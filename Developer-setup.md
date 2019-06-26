@@ -5,7 +5,11 @@ There are two distinct components, the Go backend and the React frontend. In the
 
 1. Copy `config.toml.sample` as `config.toml` and add your config.
 2. `make deps` (to install Go dependencies for the backend and the JS dependencies for the frontend).
-3. `make build` to build the listmonk binary. Once the binary is built, run `./listmonk --install` to run the DB setup. listmonk uses PostgreSQL as its data store and has only been tested with PostgreSQL 10.
+3. `make build` to build the listmonk binary. Once the binary is built, run `./listmonk --install` to run the DB setup.
+
+> listmonk uses PostgreSQL as its data store and has only been tested with PostgreSQL 10.
+
+> [mailhog](https://github.com/mailhog/MailHog) is an excellent standalone mock SMTP server (with a UI) for testing and dev.
 
 ### Running the dev environment
 1. Run `make run` to start the listmonk Go server.
