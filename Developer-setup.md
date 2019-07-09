@@ -43,7 +43,5 @@ server {
 
 # Production build
 
-1. `make build` to build the Go binary if it's changed. `make build-frontend` to build if the JS frontend has changed.
-
-2. `make dist` then embeds all the static frontend assets into the listmonk binary making it distributable.
+Run `make dist` (this will build the Go bonary, build the Javascript frontend, and embed the static assets into the binary).
 
