@@ -1,2 +1,3 @@
 - [Developer setup](https://github.com/knadh/listmonk/wiki/Developer-setup)
 - [Production Nginx config](https://github.com/knadh/listmonk/wiki/Production-Nginx-config)
+- [Contributing to docs](https://github.com/knadh/listmonk/wiki/Contributing-to-docs)
