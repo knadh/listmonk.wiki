@@ -24,7 +24,7 @@ server {
     }
 
     # Public endpoints that should not be behind auth.
-    location /unsubscribe {
+    location /subscription {
         proxy_pass http://listmonk;
     }
 
