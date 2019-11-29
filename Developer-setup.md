@@ -16,6 +16,13 @@ There are two distinct components, the Go backend and the React frontend. In the
 2. Run `make run-frontend` to start the React frontend (in dev mode using yarn).
 3. Then visit `http://localhost:9001` after setting up a dev proxy (see below).
 
+### Configuring with environment variables
+Config keys in config.toml can also be provided to listmonk as environment variables prefixed by `LISTMONK_` and periods are replaced by `__` (double underscore). Example:
+```
+LISTMONK_db__host = "localhost"
+LISTMONK_db__password = "xxxx"
+```
+
 # Dev proxy
 
 ### Setup an Nginx proxy endpoint
