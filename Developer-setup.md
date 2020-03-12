@@ -50,5 +50,5 @@ server {
 
 # Production build
 
-Run `make dist` (this will build the Go bonary, build the Javascript frontend, and embed the static assets into the binary).
+Run `make dist` (this will build the Go binary, build the Javascript frontend, and embed the static assets into the binary).
 
