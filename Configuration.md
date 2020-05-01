@@ -21,7 +21,7 @@ LISTMONK_db__password = "xxxx"
 - `LISTMONK_root`: Public root URL of the listmonk installation that'll be used in the messages for linking to images, unsubscribe page etc. Default: **"https://listmonk.mysite.com"**
 - `LISTMONK_logo_url`: (Optional) full URL to the static logo to be displayed on user facing view such as the unsubscription page. eg: https://mysite.com/images/logo.svg. Default: **"https://listmonk.mysite.com/public/static/logo.png"**
 - `LISTMONK_favicon_url`: (Optional) full URL to the static favicon to be displayed on user facing view such as the unsubscription page. eg: https://mysite.com/images/favicon.png. Default: **"https://listmonk.mysite.com/public/static/favicon.png"**
-- `LISTMONK_from_email`: The default 'from' e-mail for outgoing e-mail campaigns. Default: **"listmonk <from@mail.com>"**
+- `LISTMONK_from_email`: The default 'from' e-mail for outgoing e-mail campaigns. Default: **"listmonk \<from@mail.com>"**
 - `LISTMONK_notify_emails`: List of e-mail addresses to which admin notifications such as import updates, campaign completion, failure etc. should be sent. To disable notifications, set an empty list, eg: notify_emails = []. Default: **["admin1@mysite.com", "admin2@mysite.com"]**
 - `LISTMONK_concurrency`: Maximum concurrent workers that will attempt to send messages simultaneously. This should depend on the number of CPUs the machine has and also the number of simultaenous e-mails the mail server will. Default: **"100"**
 - `LISTMONK_max_send_errors`: The number of errors (eg: SMTP timeouts while e-mailing) a running campaign should tolerate before it is paused for manual investigation or intervention. Set to 0 to never pause. Default: **"1000"**
